@@ -1,0 +1,70 @@
+{
+  "week_start": "2026-11-16",
+  "data": [
+    {
+      "ticker": "BIDU",
+      "scheduled_date": "Nov 16/b",
+      "open_trade_date": "2026-11-15 (Sunday)"
+    },
+    {
+      "ticker": "DIS",
+      "scheduled_date": "Nov 17/b",
+      "open_trade_date": "2026-11-16 (Monday)"
+    },
+    {
+      "ticker": "HD",
+      "scheduled_date": "Nov 17/b",
+      "open_trade_date": "2026-11-16 (Monday)"
+    },
+    {
+      "ticker": "NVDA",
+      "scheduled_date": "Nov 17/a",
+      "open_trade_date": "2026-11-17 (Tuesday)"
+    },
+    {
+      "ticker": "LOW",
+      "scheduled_date": "Nov 18/b",
+      "open_trade_date": "2026-11-17 (Tuesday)"
+    },
+    {
+      "ticker": "TGT",
+      "scheduled_date": "Nov 18/b",
+      "open_trade_date": "2026-11-17 (Tuesday)"
+    },
+    {
+      "ticker": "TJX",
+      "scheduled_date": "Nov 18/b",
+      "open_trade_date": "2026-11-17 (Tuesday)"
+    },
+    {
+      "ticker": "PANW",
+      "scheduled_date": "Nov 18/a",
+      "open_trade_date": "2026-11-18 (Wednesday)"
+    },
+    {
+      "ticker": "BABA",
+      "scheduled_date": "Nov 19/b",
+      "open_trade_date": "2026-11-18 (Wednesday)"
+    },
+    {
+      "ticker": "PDD",
+      "scheduled_date": "Nov 19/b",
+      "open_trade_date": "2026-11-18 (Wednesday)"
+    },
+    {
+      "ticker": "WMT",
+      "scheduled_date": "Nov 19/b",
+      "open_trade_date": "2026-11-18 (Wednesday)"
+    },
+    {
+      "ticker": "INTU",
+      "scheduled_date": "Nov 19/a",
+      "open_trade_date": "2026-11-19 (Thursday)"
+    },
+    {
+      "ticker": "ROST",
+      "scheduled_date": "Nov 19/a",
+      "open_trade_date": "2026-11-19 (Thursday)"
+    }
+  ]
+}
