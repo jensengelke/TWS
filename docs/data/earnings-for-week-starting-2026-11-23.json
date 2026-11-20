@@ -1,0 +1,60 @@
+{
+  "week_start": "2026-11-23",
+  "data": [
+    {
+      "ticker": "ZM",
+      "scheduled_date": "Nov 23/a",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "ADI",
+      "scheduled_date": "Nov 24/b",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "BBY",
+      "scheduled_date": "Nov 24/b",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "BURL",
+      "scheduled_date": "Nov 24/b",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "DKS",
+      "scheduled_date": "Nov 24/b",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "DLTR",
+      "scheduled_date": "Nov 24/b",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "MDT",
+      "scheduled_date": "Nov 24/b",
+      "open_trade_date": "2026-11-23 (Monday)"
+    },
+    {
+      "ticker": "ADSK",
+      "scheduled_date": "Nov 24/a",
+      "open_trade_date": "2026-11-24 (Tuesday)"
+    },
+    {
+      "ticker": "DELL",
+      "scheduled_date": "Nov 24/a",
+      "open_trade_date": "2026-11-24 (Tuesday)"
+    },
+    {
+      "ticker": "WDAY",
+      "scheduled_date": "Nov 24/a",
+      "open_trade_date": "2026-11-24 (Tuesday)"
+    },
+    {
+      "ticker": "DE",
+      "scheduled_date": "Nov 25/b",
+      "open_trade_date": "2026-11-24 (Tuesday)"
+    }
+  ]
+}
