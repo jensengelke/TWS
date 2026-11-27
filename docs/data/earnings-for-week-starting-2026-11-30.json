@@ -1,0 +1,60 @@
+{
+  "week_start": "2026-11-30",
+  "data": [
+    {
+      "ticker": "RBRK",
+      "scheduled_date": "Nov 30/a",
+      "open_trade_date": "2026-11-30 (Monday)"
+    },
+    {
+      "ticker": "CRDO",
+      "scheduled_date": "Dec 01/a",
+      "open_trade_date": "2026-12-01 (Tuesday)"
+    },
+    {
+      "ticker": "MDB",
+      "scheduled_date": "Dec 01/a",
+      "open_trade_date": "2026-12-01 (Tuesday)"
+    },
+    {
+      "ticker": "MRVL",
+      "scheduled_date": "Dec 01/a",
+      "open_trade_date": "2026-12-01 (Tuesday)"
+    },
+    {
+      "ticker": "OKTA",
+      "scheduled_date": "Dec 01/a",
+      "open_trade_date": "2026-12-01 (Tuesday)"
+    },
+    {
+      "ticker": "CRM",
+      "scheduled_date": "Dec 02/a",
+      "open_trade_date": "2026-12-02 (Wednesday)"
+    },
+    {
+      "ticker": "SNOW",
+      "scheduled_date": "Dec 02/a",
+      "open_trade_date": "2026-12-02 (Wednesday)"
+    },
+    {
+      "ticker": "DG",
+      "scheduled_date": "Dec 03/b",
+      "open_trade_date": "2026-12-02 (Wednesday)"
+    },
+    {
+      "ticker": "KR",
+      "scheduled_date": "Dec 03/b",
+      "open_trade_date": "2026-12-02 (Wednesday)"
+    },
+    {
+      "ticker": "DOCU",
+      "scheduled_date": "Dec 03/a",
+      "open_trade_date": "2026-12-03 (Thursday)"
+    },
+    {
+      "ticker": "ULTA",
+      "scheduled_date": "Dec 03/a",
+      "open_trade_date": "2026-12-03 (Thursday)"
+    }
+  ]
+}
