@@ -1,0 +1,35 @@
+{
+  "week_start": "2026-12-07",
+  "data": [
+    {
+      "ticker": "LULU",
+      "scheduled_date": "Dec 08/a",
+      "open_trade_date": "2026-12-08 (Tuesday)"
+    },
+    {
+      "ticker": "SNPS",
+      "scheduled_date": "Dec 08/a",
+      "open_trade_date": "2026-12-08 (Tuesday)"
+    },
+    {
+      "ticker": "ADBE",
+      "scheduled_date": "Dec 09/a",
+      "open_trade_date": "2026-12-09 (Wednesday)"
+    },
+    {
+      "ticker": "AVGO",
+      "scheduled_date": "Dec 09/a",
+      "open_trade_date": "2026-12-09 (Wednesday)"
+    },
+    {
+      "ticker": "CIEN",
+      "scheduled_date": "Dec 10/b",
+      "open_trade_date": "2026-12-09 (Wednesday)"
+    },
+    {
+      "ticker": "COST",
+      "scheduled_date": "Dec 10/a",
+      "open_trade_date": "2026-12-10 (Thursday)"
+    }
+  ]
+}
