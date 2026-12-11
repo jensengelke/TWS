@@ -1,0 +1,35 @@
+{
+  "week_start": "2026-12-14",
+  "data": [
+    {
+      "ticker": "ORCL",
+      "scheduled_date": "Dec 14/a",
+      "open_trade_date": "2026-12-14 (Monday)"
+    },
+    {
+      "ticker": "JBL",
+      "scheduled_date": "Dec 16/b",
+      "open_trade_date": "2026-12-15 (Tuesday)"
+    },
+    {
+      "ticker": "LEN",
+      "scheduled_date": "Dec 16/a",
+      "open_trade_date": "2026-12-16 (Wednesday)"
+    },
+    {
+      "ticker": "ACN",
+      "scheduled_date": "Dec 17/b",
+      "open_trade_date": "2026-12-16 (Wednesday)"
+    },
+    {
+      "ticker": "CTAS",
+      "scheduled_date": "Dec 17/b",
+      "open_trade_date": "2026-12-16 (Wednesday)"
+    },
+    {
+      "ticker": "MU",
+      "scheduled_date": "Dec 17/a",
+      "open_trade_date": "2026-12-17 (Thursday)"
+    }
+  ]
+}
